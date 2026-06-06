@@ -14,9 +14,13 @@ A Python-based Simple Keylogger developed for educational and cybersecurity lear
 
 🛠️ Technologies Used
 
+
 🐍 Python 3
+
 📚 Keyboard/Pynput Library
+
 📄 File Handling
+
 
 🎯 Learning Outcomes
 
